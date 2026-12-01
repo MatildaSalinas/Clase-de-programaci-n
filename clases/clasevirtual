@@ -1,0 +1,109 @@
+print("hola mundo")
+#Definir las variables y asignar valores
+denominador=2
+numerador=111
+#Definir que se va a dividir entre que
+division= numerador/denominador
+#redondeamos
+division= int(division)
+#multiplicas y restas
+print(division)
+
+print (ord("+"))
+print (chr(126))
+
+palabra="hola"
+primera=palabra[0]
+mayus=ord(primera)-32
+nueva=chr(mayus)+palabra[1:]
+print(nueva)
+
+palabra="aola"
+primera=palabra[0]
+#checar que la primera sea minuscula
+#checar ascii entre 97 y 122
+letra_a=ord("a")
+letra_z=ord("z")
+if 97 <=ord(primera)<=122:
+    mayus=ord(primera)-32
+else:
+    mayus=ord(primera)
+nueva=chr(mayus)+palabra[1:]
+print(nueva)
+
+def sumaNumeros(a,b):
+    c=a+b
+    return c
+print(sumaNumeros(1,2))
+
+def capitalizar(palabra):
+    primera=palabra[0]
+    if 97 <=ord(primera)<=122:
+        mayus=ord(primera)-32
+    else:
+        mayus=ord(primera)
+    nueva=chr(mayus)+palabra[1:]
+    return(nueva)
+print(capitalizar("hola"))
+print(capitalizar("ricardo,"))
+print(capitalizar("emilia"))
+print(capitalizar("te"))
+print(capitalizar("ama"))
+
+def capitalizar(palabra):
+    primera=palabra[0]
+    if 97 <=ord(primera)<=122:
+        mayus=ord(primera)-32
+    else:
+        mayus=ord(primera)
+    nueva=chr(mayus)+palabra[1:]
+    return(nueva)
+print(capitalizar("hola"))
+print(capitalizar("Hola"))
+print(capitalizar("24fg"))
+
+import turtle as t
+t.speed(0)
+t.bgcolor("black")
+t.color("white")
+t.hideturtle()
+for i in range(800):
+    t.circle(i-5)
+    t.left(6)
+t.done() 
+
+salida=open("miarchivo.txt","w")
+salida.write("Holamundo!\n")
+salida.write("Hola de nuevo\n")
+salida.write("Hola de nuevo xd\n")
+salida.close()
+
+conjunto={"a","b","c"}
+print(conjunto)
+conjunto.add("a")
+print(conjunto)
+conjunto.add("d")
+print(conjunto)
+
+conjunto={"a","b","c"}
+conjunto.remove("b")
+print(conjunto)
+conjunto.remove("b")
+
+conjunto={"a","b","c"}
+if "b" in conjunto:
+    conjunto.remove("b")
+print(conjunto)
+if "b" in conjunto:
+    conjunto.remove("b")
+print(conjunto)
+
+dicNumeros={1:"a",2:"b",3:"c"}
+dicLetras={"primera":"a","segunda":"b","tercera":"c"}
+dicNumeros[1]
+dicLetras["primera"]
+print("a")
+
+dicLetras={"primera":"a","segunda":"b","tercera":"c"}
+for llave in dicLetras.keys():
+    print(f"llave:{llave},valor:{dicLetras[llave]}")
